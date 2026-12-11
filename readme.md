@@ -57,7 +57,11 @@ cd ..
 ## 🖼️ ผลลัพธ์การทำงาน
 
 ### แบบฝึกหัดที่ 1: Multithreading
-![ผลลัพธ์ Multithreading] 
+![ผลลัพธ์ Multithreading] <img width="1919" height="1079" alt="Screenshot 2026-12-11 100212" src="https://github.com/user-attachments/assets/5b7fb5bb-cd00-483d-b850-21c191ace49d" />
+
 
 ### แบบฝึกหัดที่ 2: Asynchronous
-![ผลลัพธ์ Asynchronous]
+![ผลลัพธ์ Asynchronous] <img width="1919" height="1079" alt="Screenshot 2026-12-11 100237" src="https://github.com/user-attachments/assets/8a1dc4ae-9aaf-4686-b778-1d6977d9780a" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-11 100244" src="https://github.com/user-attachments/assets/c97a4948-ecc0-47ce-bbb3-628f4e69bc50" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-11 100251" src="https://github.com/user-attachments/assets/c891e0a9-eb64-40b8-8ad6-8e15152bd692" />
+
